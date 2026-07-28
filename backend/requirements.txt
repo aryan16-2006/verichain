@@ -1,0 +1,18 @@
+fastapi>=0.110.0
+uvicorn>=0.28.0
+sqlalchemy>=2.0.28
+alembic>=1.13.1
+pydantic>=2.6.4
+pydantic-settings>=2.2.1
+python-multipart>=0.0.9
+cryptography>=42.0.5
+python-jose[cryptography]>=3.3.0
+pytest>=8.1.1
+eth-account>=0.11.0
+web3>=6.15.1
+psycopg2-binary>=2.9.9
+requests>=2.31.0
+python-dotenv>=1.0.1
+reportlab>=4.1.0
+tesserocr>=2.7.0 ; sys_platform != "win32"
+# Note: For Windows we will use client-side OCR (Tesseract.js) to avoid heavy binary installs, but we can write a fallback service.
